@@ -224,6 +224,15 @@ main{align-items:start;}
 @media (max-width:640px){ main{grid-template-columns:1fr;} }
 .col{gap:24px;}
 .col i{border-radius:8px 8px 0 0;}
+
+/* grid items shrink so wide tables scroll inside their card instead of widening the page */
+main>*{min-width:0;}
+section{min-width:0;}
+.scroll{max-width:100%;}
+@media (max-width:640px){
+  th,td{white-space:normal; padding:10px 12px;}
+  .card,.panel,section{border-radius:18px;}
+}
 </style></head><body>
 <header><div class="brand"><div class="logo">C</div><div><div class="brand-name">Codifyre AI</div><div class="brand-sub">ERA 835 Parser</div></div></div><div class="spacer"></div><button class="toggle" id="theme-toggle" type="button">Dark mode</button></header>
 <main><div class="pagehead"><h1>Payment reconciliation</h1></div><section class="kpis"><div class='card kpi'><span class='muted'>Payments</span><b>2</b></div><div class='card kpi'><span class='muted'>Claims</span><b>12</b></div><div class='card kpi'><span class='muted'>Charged</span><b>$5,986.00</b></div><div class='card kpi'><span class='muted'>Paid</span><b>$4,283.00</b></div><div class='card kpi'><span class='muted'>Denial rate</span><b>16.7%</b></div><div class='card kpi'><span class='muted'>Adjustments</span><b>$1,703.00</b></div></section>
